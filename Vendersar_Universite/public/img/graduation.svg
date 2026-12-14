@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700">
+<defs><linearGradient id="fond" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a2c17"/><stop offset="1" stop-color="#8a6a45"/></linearGradient><radialGradient id="lum" cx=".5" cy=".3" r=".6"><stop offset="0" stop-color="#d9c4a0" stop-opacity=".55"/><stop offset="1" stop-color="#d9c4a0" stop-opacity="0"/></radialGradient></defs>
+<rect width="1200" height="700" fill="url(#fond)"/><rect width="1200" height="700" fill="url(#lum)"/>
+<g transform="translate(250 150) rotate(-22) scale(0.85)"><rect x="-34" y="4" width="68" height="22" fill="#18120d"/><polygon points="-62,2 0,-24 62,2 0,28" fill="#18120d" stroke="#d9c4a0" stroke-width="2"/><line x1="0" y1="2" x2="52" y2="14" stroke="#d9c4a0" stroke-width="3"/><circle cx="54" cy="30" r="6" fill="#d9c4a0"/><line x1="54" y1="14" x2="54" y2="30" stroke="#d9c4a0" stroke-width="3"/></g>
+<g transform="translate(520 85) rotate(14) scale(0.85)"><rect x="-34" y="4" width="68" height="22" fill="#18120d"/><polygon points="-62,2 0,-24 62,2 0,28" fill="#18120d" stroke="#d9c4a0" stroke-width="2"/><line x1="0" y1="2" x2="52" y2="14" stroke="#d9c4a0" stroke-width="3"/><circle cx="54" cy="30" r="6" fill="#d9c4a0"/><line x1="54" y1="14" x2="54" y2="30" stroke="#d9c4a0" stroke-width="3"/></g>
+<g transform="translate(800 140) rotate(-10) scale(0.85)"><rect x="-34" y="4" width="68" height="22" fill="#18120d"/><polygon points="-62,2 0,-24 62,2 0,28" fill="#18120d" stroke="#d9c4a0" stroke-width="2"/><line x1="0" y1="2" x2="52" y2="14" stroke="#d9c4a0" stroke-width="3"/><circle cx="54" cy="30" r="6" fill="#d9c4a0"/><line x1="54" y1="14" x2="54" y2="30" stroke="#d9c4a0" stroke-width="3"/></g>
+<g transform="translate(1010 70) rotate(24) scale(0.85)"><rect x="-34" y="4" width="68" height="22" fill="#18120d"/><polygon points="-62,2 0,-24 62,2 0,28" fill="#18120d" stroke="#d9c4a0" stroke-width="2"/><line x1="0" y1="2" x2="52" y2="14" stroke="#d9c4a0" stroke-width="3"/><circle cx="54" cy="30" r="6" fill="#d9c4a0"/><line x1="54" y1="14" x2="54" y2="30" stroke="#d9c4a0" stroke-width="3"/></g>
+<g transform="translate(130 250) rotate(10) scale(0.85)"><rect x="-34" y="4" width="68" height="22" fill="#18120d"/><polygon points="-62,2 0,-24 62,2 0,28" fill="#18120d" stroke="#d9c4a0" stroke-width="2"/><line x1="0" y1="2" x2="52" y2="14" stroke="#d9c4a0" stroke-width="3"/><circle cx="54" cy="30" r="6" fill="#d9c4a0"/><line x1="54" y1="14" x2="54" y2="30" stroke="#d9c4a0" stroke-width="3"/></g>
+<path d="M108 660 L124 390 Q170 355 216 390 L232 660Z" fill="#18120d" stroke="#d9c4a0" stroke-width="2"/>
+<rect x="161" y="370" width="18" height="290" fill="#d9c4a0" opacity=".9"/>
+<circle cx="170" cy="322" r="38" fill="#6b4226"/>
+<circle cx="157" cy="318" r="4" fill="#18120d"/><circle cx="183" cy="318" r="4" fill="#18120d"/>
+<path d="M154 336 Q170 350 186 336" stroke="#18120d" stroke-width="3" fill="none" stroke-linecap="round"/>
+<g transform="translate(170 276) rotate(0) scale(0.95)"><rect x="-34" y="4" width="68" height="22" fill="#18120d"/><polygon points="-62,2 0,-24 62,2 0,28" fill="#18120d" stroke="#d9c4a0" stroke-width="2"/><line x1="0" y1="2" x2="52" y2="14" stroke="#d9c4a0" stroke-width="3"/><circle cx="54" cy="30" r="6" fill="#d9c4a0"/><line x1="54" y1="14" x2="54" y2="30" stroke="#d9c4a0" stroke-width="3"/></g>
+<g transform="rotate(-18 210 530)"><rect x="180" y="520" width="76" height="16" rx="8" fill="#fffdf8"/><rect x="214" y="520" width="8" height="16" fill="#b0302a"/></g>
+<path d="M288 660 L304 405 Q350 370 396 405 L412 660Z" fill="#4a2c17" stroke="#d9c4a0" stroke-width="2"/>
+<rect x="341" y="385" width="18" height="275" fill="#d9c4a0" opacity=".9"/>
+<circle cx="350" cy="337" r="38" fill="#8d5a3b"/>
+<circle cx="337" cy="333" r="4" fill="#18120d"/><circle cx="363" cy="333" r="4" fill="#18120d"/>
+<path d="M334 351 Q350 365 366 351" stroke="#18120d" stroke-width="3" fill="none" stroke-linecap="round"/>
+<g transform="translate(350 291) rotate(0) scale(0.95)"><rect x="-34" y="4" width="68" height="22" fill="#18120d"/><polygon points="-62,2 0,-24 62,2 0,28" fill="#18120d" stroke="#d9c4a0" stroke-width="2"/><line x1="0" y1="2" x2="52" y2="14" stroke="#d9c4a0" stroke-width="3"/><circle cx="54" cy="30" r="6" fill="#d9c4a0"/><line x1="54" y1="14" x2="54" y2="30" stroke="#d9c4a0" stroke-width="3"/></g>
+<g transform="rotate(-18 390 545)"><rect x="360" y="535" width="76" height="16" rx="8" fill="#fffdf8"/><rect x="394" y="535" width="8" height="16" fill="#b0302a"/></g>
+<path d="M468 660 L484 390 Q530 355 576 390 L592 660Z" fill="#18120d" stroke="#d9c4a0" stroke-width="2"/>
+<rect x="521" y="370" width="18" height="290" fill="#d9c4a0" opacity=".9"/>
+<circle cx="530" cy="322" r="38" fill="#5c3a21"/>
+<circle cx="517" cy="318" r="4" fill="#18120d"/><circle cx="543" cy="318" r="4" fill="#18120d"/>
+<path d="M514 336 Q530 350 546 336" stroke="#18120d" stroke-width="3" fill="none" stroke-linecap="round"/>
+<g transform="translate(530 276) rotate(0) scale(0.95)"><rect x="-34" y="4" width="68" height="22" fill="#18120d"/><polygon points="-62,2 0,-24 62,2 0,28" fill="#18120d" stroke="#d9c4a0" stroke-width="2"/><line x1="0" y1="2" x2="52" y2="14" stroke="#d9c4a0" stroke-width="3"/><circle cx="54" cy="30" r="6" fill="#d9c4a0"/><line x1="54" y1="14" x2="54" y2="30" stroke="#d9c4a0" stroke-width="3"/></g>
+<g transform="rotate(-18 570 530)"><rect x="540" y="520" width="76" height="16" rx="8" fill="#fffdf8"/><rect x="574" y="520" width="8" height="16" fill="#b0302a"/></g>
+<path d="M648 660 L664 405 Q710 370 756 405 L772 660Z" fill="#4a2c17" stroke="#d9c4a0" stroke-width="2"/>
+<rect x="701" y="385" width="18" height="275" fill="#d9c4a0" opacity=".9"/>
+<circle cx="710" cy="337" r="38" fill="#a06a45"/>
+<circle cx="697" cy="333" r="4" fill="#18120d"/><circle cx="723" cy="333" r="4" fill="#18120d"/>
+<path d="M694 351 Q710 365 726 351" stroke="#18120d" stroke-width="3" fill="none" stroke-linecap="round"/>
+<g transform="translate(710 291) rotate(0) scale(0.95)"><rect x="-34" y="4" width="68" height="22" fill="#18120d"/><polygon points="-62,2 0,-24 62,2 0,28" fill="#18120d" stroke="#d9c4a0" stroke-width="2"/><line x1="0" y1="2" x2="52" y2="14" stroke="#d9c4a0" stroke-width="3"/><circle cx="54" cy="30" r="6" fill="#d9c4a0"/><line x1="54" y1="14" x2="54" y2="30" stroke="#d9c4a0" stroke-width="3"/></g>
+<g transform="rotate(-18 750 545)"><rect x="720" y="535" width="76" height="16" rx="8" fill="#fffdf8"/><rect x="754" y="535" width="8" height="16" fill="#b0302a"/></g>
+<path d="M828 660 L844 390 Q890 355 936 390 L952 660Z" fill="#18120d" stroke="#d9c4a0" stroke-width="2"/>
+<rect x="881" y="370" width="18" height="290" fill="#d9c4a0" opacity=".9"/>
+<circle cx="890" cy="322" r="38" fill="#7a4a2c"/>
+<circle cx="877" cy="318" r="4" fill="#18120d"/><circle cx="903" cy="318" r="4" fill="#18120d"/>
+<path d="M874 336 Q890 350 906 336" stroke="#18120d" stroke-width="3" fill="none" stroke-linecap="round"/>
+<g transform="translate(890 276) rotate(0) scale(0.95)"><rect x="-34" y="4" width="68" height="22" fill="#18120d"/><polygon points="-62,2 0,-24 62,2 0,28" fill="#18120d" stroke="#d9c4a0" stroke-width="2"/><line x1="0" y1="2" x2="52" y2="14" stroke="#d9c4a0" stroke-width="3"/><circle cx="54" cy="30" r="6" fill="#d9c4a0"/><line x1="54" y1="14" x2="54" y2="30" stroke="#d9c4a0" stroke-width="3"/></g>
+<g transform="rotate(-18 930 530)"><rect x="900" y="520" width="76" height="16" rx="8" fill="#fffdf8"/><rect x="934" y="520" width="8" height="16" fill="#b0302a"/></g>
+<path d="M988 660 L1004 405 Q1050 370 1096 405 L1112 660Z" fill="#4a2c17" stroke="#d9c4a0" stroke-width="2"/>
+<rect x="1041" y="385" width="18" height="275" fill="#d9c4a0" opacity=".9"/>
+<circle cx="1050" cy="337" r="38" fill="#6b4226"/>
+<circle cx="1037" cy="333" r="4" fill="#18120d"/><circle cx="1063" cy="333" r="4" fill="#18120d"/>
+<path d="M1034 351 Q1050 365 1066 351" stroke="#18120d" stroke-width="3" fill="none" stroke-linecap="round"/>
+<g transform="translate(1050 291) rotate(0) scale(0.95)"><rect x="-34" y="4" width="68" height="22" fill="#18120d"/><polygon points="-62,2 0,-24 62,2 0,28" fill="#18120d" stroke="#d9c4a0" stroke-width="2"/><line x1="0" y1="2" x2="52" y2="14" stroke="#d9c4a0" stroke-width="3"/><circle cx="54" cy="30" r="6" fill="#d9c4a0"/><line x1="54" y1="14" x2="54" y2="30" stroke="#d9c4a0" stroke-width="3"/></g>
+<g transform="rotate(-18 1090 545)"><rect x="1060" y="535" width="76" height="16" rx="8" fill="#fffdf8"/><rect x="1094" y="535" width="8" height="16" fill="#b0302a"/></g>
+<rect y="650" width="1200" height="50" fill="#18120d"/>
+<text x="600" y="684" text-anchor="middle" font-family="Georgia,serif" font-size="24" fill="#d9c4a0" letter-spacing="2">Félicitations aux diplômés de l'UAH</text>
+</svg>
